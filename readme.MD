@@ -4,7 +4,7 @@
 
 
 ##Tecnologías y herrramientas## 
-***JavaScript** (Lógica del proyecto)
+**JavaScript** (Lógica del proyecto)
 **SweetAlert2** (Alertas interactivas y captura de datos)
 **HTML5** (Estructura y vinculación del script)
 **CSS3** (Estilos y personalización de la interfaz)
